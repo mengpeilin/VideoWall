@@ -17,7 +17,7 @@ Ensure you have Python 3.8+ installed, then install the required dependencies:
 pip install numpy opencv-python
 ```
 
-## 🚀 Usage
+## Usage
 
 ### Basic Render
 Render a 1080p video wall from a directory of clips:
@@ -33,7 +33,7 @@ python render_video_wall.py \
     --initial-files clip_01.mp4 clip_02.mp4
 ```
 
-## ⚙️ Command Line Arguments
+## Command Line Arguments
 
 | Argument | Description | Default |
 | :--- | :--- | :--- |
@@ -46,7 +46,7 @@ python render_video_wall.py \
 | `--recursive` | Search for videos in subdirectories. | `False` |
 | `--crop-opening-window` | Prevents side videos from "popping in" during the initial zoom. | `False` |
 
-## 🧠 Technical Details
+## Technical Details
 
 The renderer maps a **World Coordinate System** to a **Screen Coordinate System** in real-time.
 - **Interpolation**: The camera center ($x, y$) and the scale factor ($s$) are interpolated using $f(x) = 3x^2 - 2x^3$ to ensure the motion starts and ends with zero acceleration.
